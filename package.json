@@ -66,5 +66,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "resolutions": {
+    "node-forge": "1.4.4",
+    "websocket-driver": "0.8.3"
   }
 }
